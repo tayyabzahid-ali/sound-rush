@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#15191e">
+<meta name="description" content="Sound Rush: run, listen, and choose the matching meme. Play solo or race a friend.">
+<title>Sound Rush | Play Online</title>
+<style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#15191e;color:#edf0f3;font-family:system-ui}#game{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;background:#15191e}noscript{padding:24px;display:block}</style>
+</head>
+<body>
+<iframe id="game" title="Sound Rush game" allow="autoplay; clipboard-write; fullscreen" allowfullscreen></iframe>
+<noscript>Enable JavaScript to play Sound Rush.</noscript>
+<script>
+const game=new URL('https://sound-rush-eren.intentcliff2048.chatgpt.site/');
+game.searchParams.set('embed','github-pages');
+const room=new URLSearchParams(location.search).get('room');
+if(room&&/^[A-HJ-NP-Z2-9]{6}$/i.test(room))game.searchParams.set('room',room.toUpperCase());
+document.getElementById('game').src=game.href;
+</script>
+</body></html>
